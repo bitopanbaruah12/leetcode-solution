@@ -39,6 +39,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
@@ -184,6 +185,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2199-two-furthest-houses-with-different-colors](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2199-two-furthest-houses-with-different-colors) |
