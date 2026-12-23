@@ -28,6 +28,7 @@
 | [0162-find-peak-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
@@ -86,6 +87,7 @@
 | [0169-majority-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
@@ -222,6 +224,7 @@
 | [0056-merge-intervals](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
