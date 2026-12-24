@@ -163,6 +163,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
 | [0657-robot-return-to-origin](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1260-shift-2d-grid) |
@@ -182,6 +183,7 @@
 | [0202-happy-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -289,6 +291,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Heap (Priority Queue)
