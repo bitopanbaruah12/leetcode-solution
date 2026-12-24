@@ -3,20 +3,28 @@ public:
     int missingNumber(vector<int>& nums) {
         int n=nums.size();
         sort(nums.begin(),nums.end());
-        if(nums[n-1]!=n){
-            return n;
-        }
-        if(nums[0]!=0){
-            return 0;
-        }
-        int ans=0;
-        for(int i=1;i<n;i++){
-            if(nums[i]-nums[i-1]!=1){
-                ans=(nums[i]+nums[i-1])/2;
+        // if(nums[n-1]!=n){
+        //     return n;
+        // }
+        // if(nums[0]!=0){
+        //     return 0;
+        // }
+        // int ans=0;
+        // for(int i=1;i<n;i++){
+        //     if(nums[i]-nums[i-1]!=1){
+        //         ans=(nums[i]+nums[i-1])/2;
 
+        //     }
+        // }
+        // return ans;
+        int ans=0;
+
+        for(int i=0;i<n;i++){
+            if(nums[i]!=i){
+                return i;
             }
         }
-        return ans;
-        
+
+        return n;
     }
 };
