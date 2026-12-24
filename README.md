@@ -33,6 +33,7 @@
 | [0228-summary-ranges](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
@@ -93,6 +94,7 @@
 | [0219-contains-duplicate-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -115,6 +117,7 @@
 | [0136-single-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0899-binary-gap](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0899-binary-gap) |
 | [1054-complement-of-base-10-integer](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1054-complement-of-base-10-integer) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -185,6 +188,7 @@
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -233,6 +237,7 @@
 | [0217-contains-duplicate](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
@@ -275,6 +280,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0278-first-bad-version) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
