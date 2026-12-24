@@ -30,6 +30,7 @@
 | [0204-count-primes](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0219-contains-duplicate-ii) |
+| [0228-summary-ranges](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
