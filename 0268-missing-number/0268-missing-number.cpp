@@ -6,6 +6,9 @@ public:
         if(nums[n-1]!=n){
             return n;
         }
+        if(nums[0]!=0){
+            return 0;
+        }
         int ans=0;
         for(int i=1;i<n;i++){
             if(nums[i]-nums[i-1]!=1){
