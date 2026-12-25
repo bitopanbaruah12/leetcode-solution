@@ -192,6 +192,7 @@
 | [0263-ugly-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0326-power-of-three) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -341,6 +342,7 @@
 | [0206-reverse-linked-list](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0326-power-of-three) |
 | [1922-count-good-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
