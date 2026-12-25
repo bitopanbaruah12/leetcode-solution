@@ -191,6 +191,7 @@
 | [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -461,4 +462,24 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0202-happy-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
