@@ -120,6 +120,7 @@
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0342-power-of-four) |
 | [0899-binary-gap](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0899-binary-gap) |
 | [1054-complement-of-base-10-integer](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1054-complement-of-base-10-integer) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -194,6 +195,7 @@
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -344,6 +346,7 @@
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0342-power-of-four) |
 | [1922-count-good-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1922-count-good-numbers) |
 ## Stack
 |  |
