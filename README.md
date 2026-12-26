@@ -119,6 +119,7 @@
 | [0191-number-of-1-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0338-counting-bits) |
 | [0899-binary-gap](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0899-binary-gap) |
 | [1054-complement-of-base-10-integer](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1054-complement-of-base-10-integer) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -381,6 +382,7 @@
 | [0055-jump-game](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0338-counting-bits) |
 | [0907-sum-of-subarray-minimums](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
