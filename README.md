@@ -36,6 +36,7 @@
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -98,6 +99,7 @@
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -250,6 +252,7 @@
 | [0242-valid-anagram](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
@@ -277,6 +280,7 @@
 | [0344-reverse-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -299,6 +303,7 @@
 | [0275-h-index-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0436-find-right-interval](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0436-find-right-interval) |
 | [0540-single-element-in-a-sorted-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0704-binary-search) |
