@@ -100,6 +100,7 @@
 | [0290-word-pattern](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -154,6 +155,7 @@
 | [0290-word-pattern](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0383-ransom-note) |
 | [0402-remove-k-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
@@ -231,6 +233,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3019-furthest-point-from-origin](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/3019-furthest-point-from-origin) |
