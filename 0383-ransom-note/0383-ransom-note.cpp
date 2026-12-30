@@ -1,18 +1,16 @@
 class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
-        unordered_map<int,int> mp;
+        unordered_map<char, int> mp;
 
-        for(int x:magazine){
+        for (int x : magazine) {
             mp[x]++;
-
         }
 
-        for(int x: ransomNote){
-            if(mp.find(x)!=mp.end()&&mp[x]>0){
+        for (int x : ransomNote) {
+            if (mp.find(x) != mp.end() && mp[x] > 0) {
                 mp[x]--;
-            }
-            else{
+            } else {
                 return false;
             }
         }
