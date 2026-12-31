@@ -165,6 +165,7 @@
 | [0392-is-subsequence](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0657-robot-return-to-origin](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0657-robot-return-to-origin) |
@@ -187,6 +188,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0735-asteroid-collision) |
 | [1260-shift-2d-grid](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1260-shift-2d-grid) |
@@ -213,6 +215,7 @@
 | [0326-power-of-three](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1903-largest-odd-number-in-string) |
