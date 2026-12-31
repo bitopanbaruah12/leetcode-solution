@@ -161,6 +161,7 @@
 | [0383-ransom-note](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
@@ -292,6 +293,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -413,6 +415,7 @@
 | [0118-pascals-triangle](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0392-is-subsequence) |
 | [0907-sum-of-subarray-minimums](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0907-sum-of-subarray-minimums) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
