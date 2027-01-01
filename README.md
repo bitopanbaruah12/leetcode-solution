@@ -169,6 +169,7 @@
 | [0412-fizz-buzz](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
+| [0434-number-of-segments-in-a-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0657-robot-return-to-origin](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0657-robot-return-to-origin) |
 | [0796-rotate-string](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0796-rotate-string) |
