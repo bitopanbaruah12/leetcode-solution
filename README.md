@@ -133,6 +133,7 @@
 | [0338-counting-bits](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0389-find-the-difference) |
+| [0461-hamming-distance](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0461-hamming-distance) |
 | [0899-binary-gap](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/0899-binary-gap) |
 | [1054-complement-of-base-10-integer](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/1054-complement-of-base-10-integer) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/bitopanbaruah12/leetcode-solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
